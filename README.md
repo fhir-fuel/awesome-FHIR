@@ -109,6 +109,7 @@ The following systems provide support for automated testing of FHIR clients and/
 * [http://touchstone.com/ Touchstone] testing FHIR Client or Servers using Test-Driven-Development (TDD)
 * [Wind.Tunnel](https://github.com/FirelyTeam/Wind.Tunnel) - Performance & stress testing for your FHIR server.
 * [stresty](https://github.com/Aidbox/stresty) - simple yaml based tests for REST (FHIR) servers
+* [cms-0057-f-fhir-ci-gate](https://github.com/NeuramanceHQ/cms-0057-f-fhir-ci-gate) - Zero-dependency CMS-0057-F HL7 FHIR R4, Da Vinci PAS/CRD/DTR & 72h/7d Prior Auth SLA CI compliance gate backed by a 0-import Wasm64 kernel (SARIF 2.1.0).
 
 ### Data Sets
 
